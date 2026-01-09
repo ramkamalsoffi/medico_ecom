@@ -3,6 +3,7 @@ import HeroSlider from "@/components/home/HeroSlider";
 import HeroWidgets from "@/components/home/HeroWidgets";
 import ShopByCategory from "@/components/home/ShopByCategory";
 import FeaturedProducts from "@/components/home/FeaturedProducts";
+import BestSelling from "@/components/home/BestSelling";
 
 export default function Home() {
   return (
@@ -27,6 +28,10 @@ export default function Home() {
 
         <div className="mt-12">
           <FeaturedProducts />
+        </div>
+
+        <div className="mt-12">
+          <BestSelling />
         </div>
       </div>
     </div>

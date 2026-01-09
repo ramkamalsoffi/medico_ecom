@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from 'react';
-import { ChevronLeft, ChevronRight, Star, ShoppingCart } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Star, ShoppingCart, Heart, RefreshCw } from 'lucide-react';
 import clsx from 'clsx';
 
 const products = [
@@ -75,6 +75,19 @@ export default function FeaturedProducts() {
                                 {/* Placeholder Icon */}
                                 <div className="absolute inset-0 flex items-center justify-center opacity-20">
                                     <div className="text-4xl font-black text-black/20">IMG</div>
+                                </div>
+
+                                {/* Hover Action Buttons */}
+                                <div className="absolute top-3 right-3 flex flex-col space-y-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-20">
+                                    <button className="p-1.5 bg-white rounded-full shadow-md text-gray-500 hover:bg-primary hover:text-white transition-colors" title="Add to Wishlist">
+                                        <Heart className="h-4 w-4" />
+                                    </button>
+                                    <button className="p-1.5 bg-white rounded-full shadow-md text-gray-500 hover:bg-primary hover:text-white transition-colors" title="Compare">
+                                        <RefreshCw className="h-4 w-4" />
+                                    </button>
+                                    <button className="p-1.5 bg-white rounded-full shadow-md text-gray-500 hover:bg-primary hover:text-white transition-colors" title="Add to Cart">
+                                        <ShoppingCart className="h-4 w-4" />
+                                    </button>
                                 </div>
                             </div>
 
